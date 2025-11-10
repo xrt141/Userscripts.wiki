@@ -18,7 +18,7 @@ Changes Include:
 - Rename Categories
 - Change Color and Font
 
-<img width="860" height="453" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
+<img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
 
 ## General Settings
 - Define Good, Bad, or Ignore for each category. This affects the Percent Bar and Torrent coloring (If enabled)
