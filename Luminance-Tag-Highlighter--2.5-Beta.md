@@ -48,39 +48,51 @@ All tag categories are generic with 7 primary categories and at least 2 children
 ### Tag List Manager
 Tag list manager replaces the old top row tabs (one per tag category). It was getting too crowded. You now have buttons that match the category style. Press the button for a popup with the original functionality to list the tags in that category with the options to bulk add or bulk remove with a space separated list. 
 
-<img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
+You can filter the list for all categories, or just those you have enabled. 
 
-## General Settings
-- Define Good, Bad, or Ignore for each category. This affects the Percent Bar and Torrent coloring (If enabled)
-- Decide if you should Hide Torrents or Tags for the default categories of "Blacklist" and "Useless" - Useful if you rename these.
-- Categories are still hierarchical to save button space. You can name them whatever you'd like, but you will still have to choose the primary to get to the secondary.  
+### Dupe Cleanup
+Allows you to locate tags that are in more than 1 category and clean them up. The new code fixes this and it "should not" happen, but imports from 0.7 will most likely have duplicates due to the handling of that version. 
+
+Any listed tags will allow you to pick the right category, and it will remove them from the others. 
+
+### Import / Export
+Allows you to backup your configuration (copy) or import configuration (paste)
+You This should handle previous versions by keeping your names and using the old default colors. 
+This is helpful when switching browsers or machines. 
+
+
+## Other Features
+
+### Main torrent listing page
+- **Toggle Columns Button** - For smaller screens: Turn off columns you don't care about. Easily turn them back on. I turn off uploader, leechers, comments, etc... much of this is visible when you hover on the title. 
+
+### Torrent Details Page
+- **Moved Tags and Cover Image** - This will move the Tags from a single list on the right, to the center of the screen in 3 columns. (I just found HappyFappy does some of this by default) 
+- **Hide Tag Buttons** - For smaller screens + long tags. If you cant read the tag, turning of the buttons temporarily will help expose the full tag name. 
+- **Refresh Button** - Mostly added for the "Hoverbabe" userscript. Hoverbabe adds camera icons to known actresses. Pressing refresh helps re-sort alphabetically, and icons sort before letters... so all known actresses sort first.
+
+### Tags Page
+- You can now go directly to the tags.php page and categorize your tags from there. For space, the buttons are hidden until you hit edit. When you edit, some columns are hidden to allow long tags to be read on smaller screens. 
+- Synonyms are not currently supported. This is on my.. "maybe figure that out" list.  
+
+
+## Minor features / fixes
+- Settings is scrollable for smaller screens. 
+
+
+
+
+<img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
 
 <img width="1369" height="1026" alt="image" src="https://github.com/user-attachments/assets/c295cd27-34c1-420d-908f-9e4b32bc1333" />
 
-## De-Duplication
-- I found that in 0.7.9 I had a lot of tags in multiple categories. This was because adding to liked, then loved, didn't necessarily remove it from liked. Adding tags in the settings UI by pasting a space separated list, also allowed duplicates. This should all be fixed in 2.0, but if you import 0.7.9 data or if I missed a spot to dedupe... you can do it here. All torrents in multiple categories will appear, and you simply choose the one category to keep. 
-
 <img width="1370" height="451" alt="image" src="https://github.com/user-attachments/assets/9b8efe79-1b4f-4806-83c3-288902ef5071" />
 
-
-## Torrent List Page
-- Same as Version 0.7.9 - Torrent Color and Percent Bar use a different algorithm. 
-
 <img width="1392" height="597" alt="image" src="https://github.com/user-attachments/assets/e19e445f-e345-4081-a640-8533c1a38e1e" />
-
-## Torrent Detail Page
-- Moves the single column tag list to the center and splits it into 3 columns. 
-- Moves the main torrent image to the center. 
-- Hide buttons to read long tag names more easily.
 
 <img width="1034" height="857" alt="image" src="https://github.com/user-attachments/assets/b8fc511b-23f0-4d36-8847-efa5203e1e11" />
 
 <img width="1035" height="628" alt="image" src="https://github.com/user-attachments/assets/90a0041d-b45c-4163-a187-af88945f99e9" />
-
-
-## Tags Page
-- Go directly to the main Tags page and categorize your tags. 
-- Does not support synonyms (yet) 
 
 <img width="1044" height="626" alt="image" src="https://github.com/user-attachments/assets/c074c610-0f85-4d32-bddb-d82a856b451d" />
 
