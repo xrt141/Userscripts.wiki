@@ -13,6 +13,11 @@ Like anyone, I have certain preferences that don't quite fit into the default ca
 - I tested importing my 0.7.9 data a few times now... I found no issues. 
 - You can also copy the space separated list from 0.7.x under each tab and import them that way if the import fails for 0.7.x exports. 
 
+# Compatibility
+Used heavily with the following userscripts without issue:
+- Whatcd gazelle direct thumbnails
+- Hoverbabe
+- NoShitEmpornium
 
 # Major Change Details:
 All tag categories are generic with 7 primary categories and at least 2 children. Tags are "Tags1a, Tags1b, Tags1c, Tags2a, Tags2b etc." Whatever cutom name you assign is what you should see throughout the interface. "Liked", "Loved", "Blacklisted" etc.... 
@@ -81,7 +86,7 @@ This is helpful when switching browsers or machines.
 - Settings is scrollable for smaller screens.
 - Tags added to any category will remove that tag from any other categories to prevent dupes. Downgrading will add that tag back to parent category properly.
 - Downgrading "Useless" makes that tag as uncategorized instead of "disliked". - Intentional
- 
+- Adding Tags should be handled properly with real-time update (only tested on Empornium) 
 
 ## Known Issues
 - Setting or Unsetting tags as useless on torrent detials page causes them to move immediately which means you have to find them in the list if you were not done. 
