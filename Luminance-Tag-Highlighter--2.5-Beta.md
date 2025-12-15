@@ -1,13 +1,13 @@
 # Luminance Tag Highlighter+ 2.5 Beta
 Luminance Tag Highlighter is a fork of Emp++ Tag Highlighter 0.7.9
 
-Emp++ Tag Highlighter .7x by allebady has been one of my most valued plugins. This rewrite started out as a few "minor" changes to alter some of the colors and category names to my liking. I then decided that maybe adding this color and naming configuration to the settings interface would be nice... and down the rabbit hole I went rewriting everything over and over. The primary ideas are all still here.
+Emp++ Tag Highlighter .7x by allebady has been one of my most valued plugins. This rewrite started out as a few "minor" changes to alter some of the colors and category names to my liking. I then decided that maybe adding this color and naming configuration to the settings interface would be nice... and down the rabbit hole I went rewriting things, adding this and that. The primary ideas are all still here: It highlights tags, hides torrents with certain tags, hides useless tags, and more.  
 
 Like anyone, I have certain preferences that don't quite fit into the default category listing. This version allows the end user to define their own categories and customize almost everything. 
 
 # IMPORTANT
 - I made this for me. It comes without warranty or support. I'll do my best to try and fix any reported bugs or add any requested features.  
-- I tested this pretty thoroughly on empornium, happyfappy, and femdomcult. Homeporntorrents has been down, but it should work on any luminance based site.
+- I tested this pretty thoroughly on empornium, happyfappy, and femdomcult. Homeporntorrents has been down, but it should work on any luminance based site (hence the name change). 
 - I tested on all of the themes and, currently it works across them all. (Report if not) 
 - Export and save your settings from 0.7 (or my 2.0 release) if coming from there - You can use that export to go back to 0.7.9 if it's not working as expected, or if you just dont like it. 
 - I tested importing my 0.7.9 data a few times now... I found no issues. 
