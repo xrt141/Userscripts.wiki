@@ -89,8 +89,10 @@ This is helpful when switching browsers or machines.
 - Adding Tags should be handled properly with real-time update (only tested on Empornium) 
 
 ## Known Issues
-- Setting or Unsetting tags as useless on torrent detials page causes them to move immediately which means you have to find them in the list if you were not done. 
-- HappyFappy Bubblegum theme fixes take a second to apply flashing pink background. 
+- Setting or Unsetting tags as useless on torrent details page causes them to move immediately which means you have to find them in the list if you were not done. 
+- HappyFappy Bubblegum theme fixes take a second to apply flashing pink background.
+- Torrent Detail Page - Built-In tag sorting is disabled (Empornium) or causes issues like lost highlighting (HappyFappy).
+- HappyFappy Torrent Detail Page - Tags sort alphabetically across rows (horizontally) instead of vertically. This is due to HappyFappy using its own 3 column layout. 
 
 <img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
 
