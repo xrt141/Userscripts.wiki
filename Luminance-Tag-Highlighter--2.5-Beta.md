@@ -41,6 +41,9 @@ All tag categories are generic with 7 primary categories and at least 2 children
 - ---- **Site Specific** ----
 - **HappyFappy - Neutral Bubblegum Theme** - I prefer a light theme for the highlighting. HappyFappy only has one, and it's... not my preference. I remove the pink background, and the obnoxious (my opinion) header, and just make it a better (my option) light theme. Because this script runs AFTER page load, you see the pink for a second. It's an option based on my preference.
 
+<img width="1051" height="612" alt="image" src="https://hamster.is/images/2025/12/15/image98e76cf1487e0a0e.png" />
+<img alt="image" src="https://hamster.is/images/2025/12/15/image98e76cf1487e0a0e.png" />
+
 
 ### Tag Styles
 - **Name** - Define tag category names with the pencil icon. Use whatever names you prefer based on your own tastes.
