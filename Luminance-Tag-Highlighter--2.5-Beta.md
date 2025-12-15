@@ -42,7 +42,7 @@ All tag categories are generic with 7 primary categories and at least 2 children
 - **HappyFappy - Neutral Bubblegum Theme** - I prefer a light theme for the highlighting. HappyFappy only has one, and it's... not my preference. I remove the pink background, and the obnoxious (my opinion) header, and just make it a better (my option) light theme. Because this script runs AFTER page load, you see the pink for a second. It's an option based on my preference.
 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/image98e76cf1487e0a0e.png" />
+<img alt="image" src="https://hamster.is/images/2025/12/15/image001ad5cb680d4b10.png" />
 
 
 ### Tag Styles
@@ -53,7 +53,7 @@ All tag categories are generic with 7 primary categories and at least 2 children
 - **Colors + Borders** - Set the background, text, and border colors. Set border weight and styles. 
 - **Sample** - See a real-time sample of what your tags will look like. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/imagef249b0b23b305833.png" />
+<img alt="image" src="https://hamster.is/images/2025/12/15/image5ac4f43f48e80c77.png" />
 
 
 ### Tag List Manager
@@ -61,8 +61,8 @@ Tag list manager replaces the old top row tabs (one per tag category). It was ge
 
 You can filter the list for all categories, or just those you have enabled. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/imaged3d4312b06df7366.png" />
-<img alt="image" src="https://hamster.is/images/2025/12/15/image5826c25df6287de7.png" />
+<img alt="image" src="https://hamster.is/images/2025/12/15/imagedfe05f06c1d513e0.png" />
+<img alt="image" src="https://hamster.is/images/2025/12/15/image221f51d4eab3740d.png" />
 
 
 ### Dupe Cleanup
@@ -116,6 +116,13 @@ This is helpful when switching browsers or machines.
 - HappyFappy Torrent Detail Page - Tags sort alphabetically across rows (horizontally) instead of vertically. This is due to HappyFappy using its own 3 column layout. 
 
 
+## To Do / Ideas (Maybe)
+- Allow separate dark mode / light mode configurations and the ability to apply based on URL. For users who use different modes across sites.
+- Allow users to configure colors for "Torrent Coloring" option. If a user wants purple to be good and yellow to be bad... I won't judge. This will allow the user to customize for different themes. 
+- Detect the current theme and match the settings panel so the samples can be evaluated on a matching background.
+- Potential options for synonyms on the tags.php page. 
+- Hoverbabe fix - Sometimes when adding actresses to categories the Hoverbabe camera icon is included. Strip this.
+- Considering adding another group of child tags so all 7 categories have 3 children / 4 total options. Now that the config page scrolls, this might work ok.
 
 
 
