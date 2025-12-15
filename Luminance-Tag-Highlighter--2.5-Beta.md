@@ -70,6 +70,7 @@ This is helpful when switching browsers or machines.
 - **Moved Tags and Cover Image** - This will move the Tags from a single list on the right, to the center of the screen in 3 columns. (I just found HappyFappy does some of this by default) 
 - **Hide Tag Buttons** - For smaller screens + long tags. If you cant read the tag, turning of the buttons temporarily will help expose the full tag name. 
 - **Refresh Button** - Mostly added for the "Hoverbabe" userscript. Hoverbabe adds camera icons to known actresses. Pressing refresh helps re-sort alphabetically, and icons sort before letters... so all known actresses sort first.
+- **Useless Tags Move** - If you are using useless tags and set them to be hidden, they will move in and out of the hidden area when you set or unset them as useless. 
 
 ### Tags Page
 - You can now go directly to the tags.php page and categorize your tags from there. For space, the buttons are hidden until you hit edit. When you edit, some columns are hidden to allow long tags to be read on smaller screens. 
@@ -77,10 +78,14 @@ This is helpful when switching browsers or machines.
 
 
 ## Minor features / fixes
-- Settings is scrollable for smaller screens. 
+- Settings is scrollable for smaller screens.
+- Tags added to any category will remove that tag from any other categories to prevent dupes. Downgrading will add that tag back to parent category properly.
+- Downgrading "Useless" makes that tag as uncategorized instead of "disliked". - Intentional
+ 
 
-
-
+## Known Issues
+- Setting or Unsetting tags as useless on torrent detials page causes them to move immediately which means you have to find them in the list if you were not done. 
+- HappyFappy Bubblegum theme fixes take a second to apply flashing pink background. 
 
 <img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
 
