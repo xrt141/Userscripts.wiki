@@ -1,0 +1,92 @@
+# Luminance Tag Highlighter+ 2.5 Beta
+Luminance Tag Highlighter is a fork of Emp++ Tag Highlighter 0.7.9
+
+Emp++ Tag Highlighter .7x by allebady has been one of my most valued plugins. This rewrite started out as a few "minor" changes to alter some of the colors and category names to my liking. I then decided that maybe adding this color and naming configuration to the settings interface would be nice... and down the rabbit hole I went rewriting everything over and over. The primary ideas are all still here.
+
+Like anyone, I have certain preferences that don't quite fit into the default category listing. This version allows the end user to define their own categories and customize almost everything. 
+
+# IMPORTANT
+- I made this for me. It comes without warranty or support. I'll do my best to try and fix any reported bugs or add any requested features.  
+- I tested this pretty thoroughly on empornium, happyfappy, and femdomcult. Homeporntorrents has been down, but it should work on any luminance based site.
+- I tested on all of the themes and, currently it works across them all. (Report if not) 
+- Export and save your settings from 0.7 (or my 2.0 release) if coming from there - You can use that export to go back to 0.7.9 if it's not working as expected, or if you just dont like it. 
+- I tested importing my 0.7.9 data a few times now... I found no issues. 
+- You can also copy the space separated list from 0.7.x under each tab and import them that way if the import fails for 0.7.x exports. 
+
+
+# Major Change Details:
+All tag categories are generic with 7 primary categories and at least 2 children. Tags are "Tags1a, Tags1b, Tags1c, Tags2a, Tags2b etc." Whatever cutom name you assign is what you should see throughout the interface. "Liked", "Loved", "Blacklisted" etc.... 
+
+## New Settings Page Layout
+
+### General Page
+- ---- **Torrent Options** ----
+- **Tag Layout** - Allows you to adjust the way tags are displayed in many places from compact to roomy. 
+- **Use Percent Bar** - The torrent listing page will display a bar showing the tag ranking positive vs negative %
+- **Percent Bar HTML Tooltip** - Hoving on the percentbar will show a table of the positive / negative (good / bad) calulations. Disabling this will show basic info on hover. 
+- **Use Opacity on Torrents** - All original code here. fades a row if the total tags negative (bad) % is high. 
+- **Use Color on Torrents** - Will highlight torrents green or red based on overall positive / negative %. (Adjusts for dark vs light themes) Generally looks better on light themes. Considering adding user customizable color and saturation settings for this. 
+- **Use Blacklist Notice** - If using the blacklist to hide torrents, this will display a notice that the torrent was hidden.
+- **Blacklist Notice - Bookmarks** - If using the blacklist to hide torrents, this will display a notice that the torrent was hidden on the bookmarks page.
+- **Blacklist Notice - Collages** - If using the blacklist to hide torrents, this will display a notice that the torrent was hidden on the collages page.
+- **Hide torrents with Blacklisted Tags** - Because categories can now be renamed, this is actually "Tags7c" and the word "Blacklisted" is whatever you happen to name this. If you happen to reuse this, you may no longer want these hidden. This will toggle hiding these torrents. 
+- **Hide Useless Tags** - Because categories can now be renamed, this is actually "Tags7d" and the word "Useless" is whatever you happen to name this. If you happen to reuse this, you may no longer want these hidden. This will toggle hiding these tags on the torrent details page. 
+- **Disable Italic Tags (List Page)** - I dislike the italics font choice for tags. This disables that. 
+- **Use Wider Layout (Widescreen)** - If you have a wide monitor, you may want to use that wasted space and allow the site to expand beyond the hard coded max. 
+- ---- **Site Specific** ----
+- **HappyFappy - Neutral Bubblegum Theme** - I prefer a light theme for the highlighting. HappyFappy only has one, and it's... not my preference. I remove the pink background, and the obnoxious (my opinion) header, and just make it a better (my option) light theme. Because this script runs AFTER page load, you see the pink for a second. It's an option based on my preference.
+
+
+### Tag Styles
+- **Name** - Define tag category names with the pencil icon. Use whatever names you prefer based on your own tastes.
+- **Enable** - Enable / Disable the tags you want to use. Tags are still hierarchical. 7 primary, and each has 2 or 3 subcategories. This is necessary to limit the buttons on uncategorized tags. 
+- **Hide** - Hide the buttons if you wish to save space without disabling the highlighting.
+- **Value** - Custom rating for the percent bar, coloring, and opacity options. Rate any category from +20 to -20 to affect the torrent rating. 0 has no effect. 
+- **Colors + Borders** - Set the background, text, and border colors. Set border weight and styles. 
+- **Sample** - See a real-time sample of what your tags will look like. 
+
+### Tag List Manager
+Tag list manager replaces the old top row tabs (one per tag category). It was getting too crowded. You now have buttons that match the category style. Press the button for a popup with the original functionality to list the tags in that category with the options to bulk add or bulk remove with a space separated list. 
+
+<img width="1371" height="722" alt="image" src="https://github.com/user-attachments/assets/e75e2c41-ab1c-4d0c-9872-808ac5f33809" />
+
+## General Settings
+- Define Good, Bad, or Ignore for each category. This affects the Percent Bar and Torrent coloring (If enabled)
+- Decide if you should Hide Torrents or Tags for the default categories of "Blacklist" and "Useless" - Useful if you rename these.
+- Categories are still hierarchical to save button space. You can name them whatever you'd like, but you will still have to choose the primary to get to the secondary.  
+
+<img width="1369" height="1026" alt="image" src="https://github.com/user-attachments/assets/c295cd27-34c1-420d-908f-9e4b32bc1333" />
+
+## De-Duplication
+- I found that in 0.7.9 I had a lot of tags in multiple categories. This was because adding to liked, then loved, didn't necessarily remove it from liked. Adding tags in the settings UI by pasting a space separated list, also allowed duplicates. This should all be fixed in 2.0, but if you import 0.7.9 data or if I missed a spot to dedupe... you can do it here. All torrents in multiple categories will appear, and you simply choose the one category to keep. 
+
+<img width="1370" height="451" alt="image" src="https://github.com/user-attachments/assets/9b8efe79-1b4f-4806-83c3-288902ef5071" />
+
+
+## Torrent List Page
+- Same as Version 0.7.9 - Torrent Color and Percent Bar use a different algorithm. 
+
+<img width="1392" height="597" alt="image" src="https://github.com/user-attachments/assets/e19e445f-e345-4081-a640-8533c1a38e1e" />
+
+## Torrent Detail Page
+- Moves the single column tag list to the center and splits it into 3 columns. 
+- Moves the main torrent image to the center. 
+- Hide buttons to read long tag names more easily.
+
+<img width="1034" height="857" alt="image" src="https://github.com/user-attachments/assets/b8fc511b-23f0-4d36-8847-efa5203e1e11" />
+
+<img width="1035" height="628" alt="image" src="https://github.com/user-attachments/assets/90a0041d-b45c-4163-a187-af88945f99e9" />
+
+
+## Tags Page
+- Go directly to the main Tags page and categorize your tags. 
+- Does not support synonyms (yet) 
+
+<img width="1044" height="626" alt="image" src="https://github.com/user-attachments/assets/c074c610-0f85-4d32-bddb-d82a856b451d" />
+
+<img width="1051" height="612" alt="image" src="https://github.com/user-attachments/assets/f63a828b-48cd-43d7-a07d-738730eb675f" />
+
+
+
+
+
