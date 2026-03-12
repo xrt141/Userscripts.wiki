@@ -42,7 +42,7 @@ All tag categories are generic with 7 primary categories and at least 2 children
 - **HappyFappy - Neutral Bubblegum Theme** - I prefer a light theme for the highlighting. HappyFappy only has one, and it's... not my preference. I remove the pink background, and the obnoxious (my opinion) header, and just make it a better (my option) light theme. Because this script runs AFTER page load, you see the pink for a second. It's an option based on my preference.
 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/image001ad5cb680d4b10.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/image001ad5cb680d4b10.png" />
 
 
 ### Tag Styles
@@ -53,7 +53,7 @@ All tag categories are generic with 7 primary categories and at least 2 children
 - **Colors + Borders** - Set the background, text, and border colors. Set border weight and styles. 
 - **Sample** - See a real-time sample of what your tags will look like. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/image5ac4f43f48e80c77.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/image5ac4f43f48e80c77.png" />
 
 
 ### Tag List Manager
@@ -61,8 +61,8 @@ Tag list manager replaces the old top row tabs (one per tag category). It was ge
 
 You can filter the list for all categories, or just those you have enabled. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/imagedfe05f06c1d513e0.png" />
-<img alt="image" src="https://hamster.is/images/2025/12/15/image221f51d4eab3740d.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/imagedfe05f06c1d513e0.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/image221f51d4eab3740d.png" />
 
 
 ### Dupe Cleanup
@@ -81,7 +81,7 @@ This is helpful when switching browsers or machines.
 ### Main torrent listing page
 - **Toggle Columns Button** - For smaller screens: Turn off columns you don't care about. Easily turn them back on. I turn off uploader, leechers, comments, etc... much of this is visible when you hover on the title. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/image78523ebed793962c.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/image78523ebed793962c.png" />
 
 
 ### Torrent Details Page
@@ -90,9 +90,9 @@ This is helpful when switching browsers or machines.
 - **Refresh Button** - Mostly added for the "Hoverbabe" userscript. Hoverbabe adds camera icons to known actresses. Pressing refresh helps re-sort alphabetically, and icons sort before letters... so all known actresses sort first.
 - **Useless Tags Move** - If you are using useless tags and set them to be hidden, they will move in and out of the hidden area when you set or unset them as useless. 
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/imagece8ccdf2dc704c3e.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/imagece8ccdf2dc704c3e.png" />
 
-<img alt="image" src="https://hamster.is/images/2025/12/15/image1dff59ac0187a348.png" />
+<img alt="image" src="https://hamsterimg.net/images/2025/12/15/image1dff59ac0187a348.png" />
 
 
 ### Tags Page
